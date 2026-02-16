@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ร้านเติมเกม XYZ</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    body {
+      background: #0a0a0f;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* ===== Navbar ===== */
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    nav h2 {
+      color: #a855f7;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: .3s;
+    }
+
+    nav a:hover {
+      color: #a855f7;
+    }
+
+    /* ===== Hero ===== */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: radial-gradient(circle at top, #3b0764, #0a0a0f);
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      text-shadow: 0 0 25px #a855f7;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #ccc;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: white;
+      transition: .3s;
+      display: inline-block;
+    }
+
+    .btn-main {
+      background: #a855f7;
+    }
+
+    .btn-main:hover {
+      box-shadow: 0 0 20px #a855f7;
+      transform: translateY(-3px);
+    }
+
+    /* ===== Section ===== */
+    section {
+      padding: 90px 20px;
+      text-align: center;
+    }
+
+    /* ===== Products ===== */
+    .card-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #111;
+      padding: 25px;
+      border-radius: 12px;
+      width: 260px;
+      border: 1px solid #a855f7;
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px #a855f7;
+    }
+
+    /* ===== Steps ===== */
+    .steps {
+      background: #111;
+    }
+
+    .step-box {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .step-box div {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #ef4444;
+      transition: .3s;
+    }
+
+    .step-box div:hover {
+      box-shadow: 0 0 15px #ef4444;
+    }
+
+    /* ===== Contact ===== */
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      /* ระยะห่างปุ่ม */
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .btn-line {
+      background: #06c755;
+    }
+
+    .btn-line:hover {
+      box-shadow: 0 0 20px #06c755;
+    }
+
+    .btn-fb {
+      background: #1877f2;
+    }
+
+    .btn-fb:hover {
+      box-shadow: 0 0 20px #1877f2;
+    }
+
+    /* ===== Scroll Animation ===== */
+    .fade {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: .8s ease;
+    }
+
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media(max-width:768px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h2>XYZ เติมเกม</h2>
+    <div>
+      <a href="#products">สินค้า</a>
+      <a href="#steps">วิธีสั่ง</a>
+      <a href="#contact">ติดต่อ</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>เติมเกมไว ปลอดภัย 100%</h1>
+    <p>บริการตลอด 24 ชั่วโมง ราคาคุ้มค่า</p>
+    <a href="#contact" class="btn btn-main">สั่งซื้อเลย</a>
+  </section>
+
+  <section id="products" class="fade">
+    <h2>สินค้าแนะนำ</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Free Fire</h3>
+        <p>100 Diamonds - 35 บาท</p>
+        <p>310 Diamonds - 89 บาท</p>
+      </div>
+      <div class="card">
+        <h3>ROV</h3>
+        <p>บัตร 50 - 50 บาท</p>
+        <p>บัตร 90 - 90 บาท</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="steps fade">
+    <h2>ขั้นตอนการสั่งซื้อ</h2>
+    <div class="step-box">
+      <div>1️⃣ แจ้ง UID เกม</div>
+      <div>2️⃣ โอนเงิน</div>
+      <div>3️⃣ รับของทันที</div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade">
+    <h2>ติดต่อเรา</h2>
+    <div class="contact-buttons">
+      <a href="#" class="btn btn-line">Add Line</a>
+      <a href="#" class="btn btn-fb">Facebook</a>
+    </div>
+  </section>
+
+  <script>
+    const faders = document.querySelectorAll('.fade');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('show');
+      });
+    }, { threshold: 0.3 });
+    faders.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+
+</html>
